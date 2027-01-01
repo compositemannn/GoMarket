@@ -1,0 +1,2 @@
+2026-11-18T22:00:37.823052	DEBUG	api/main.go:35	Initializing postgres connection pool
+2026-11-18T22:00:37.834523	ERROR	api/main.go:42	failed to init postgres connection pool	{"error": "ping pgxpool: failed to connect to `user=bashir database=first_db`:\n\t[::1]:5432 (localhost): server error: FATAL: role \"bashir\" does not exist (SQLSTATE 28000)\n\t127.0.0.1:5432 (localhost): server error: FATAL: role \"bashir\" does not exist (SQLSTATE 28000)"}

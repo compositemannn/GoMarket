@@ -1,0 +1,19 @@
+2026-12-20T00:24:14.347546	DEBUG	api/main.go:37	Initializing postgres connection pool
+2026-12-20T00:24:14.376103	DEBUG	api/main.go:70	Starting GoMarket
+2026-12-20T00:24:14.376162	DEBUG	api/main.go:74	Initializing HTTP server
+2026-12-20T00:24:14.376474	WARN	server/server.go:54	Start HTTP server	{"addr": ":5050"}
+2026-12-20T00:28:39.430632	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "c7d8297d-01ff-4222-8bc9-e1469c008469", "url": "/api/v1/auth/register", "time": "2026-12-19T21:28:39.430629"}
+2026-12-20T00:28:39.560947	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "c7d8297d-01ff-4222-8bc9-e1469c008469", "url": "/api/v1/auth/register", "latency": "130.316ms", "status_code": 201}
+2026-12-20T00:28:55.312484	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "baca8d56-e946-4e0f-aac2-df782b769bf9", "url": "/api/v1/auth/login", "time": "2026-12-19T21:28:55.311430"}
+2026-12-20T00:28:55.421283	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "baca8d56-e946-4e0f-aac2-df782b769bf9", "url": "/api/v1/auth/login", "latency": "109.85075ms", "status_code": 200}
+2026-12-20T00:29:46.986300	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "4b95fb30-839f-4ccf-89e8-763f6f8f6923", "url": "/api/v1/users/me/password", "time": "2026-12-19T21:29:46.986264"}
+2026-12-20T00:29:47.189341	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "4b95fb30-839f-4ccf-89e8-763f6f8f6923", "url": "/api/v1/users/me/password", "latency": "203.074666ms", "status_code": 204}
+2026-12-20T00:30:06.990758	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "044e2daf-fd78-4841-bb35-22f8ccc864cb", "url": "/api/v1/users/me/password", "time": "2026-12-19T21:30:06.990739"}
+2026-12-20T00:30:06.991687	WARN	response/handler.go:79	failed to decode and validate HTTP request	{"request_id": "044e2daf-fd78-4841-bb35-22f8ccc864cb", "url": "/api/v1/users/me/password", "error": "invalid argument: validate request: Key: 'ChangePasswordRequest.OldPassword' Error:Field validation for 'OldPassword' failed on the 'required' tag\nKey: 'ChangePasswordRequest.NewPassword' Error:Field validation for 'NewPassword' failed on the 'required' tag"}
+2026-12-20T00:30:06.993899	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "044e2daf-fd78-4841-bb35-22f8ccc864cb", "url": "/api/v1/users/me/password", "latency": "3.157875ms", "status_code": 400}
+2026-12-20T00:30:26.147489	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "84e71ba6-cd76-4eda-a8ea-ab14b477ba9b", "url": "/api/v1/auth/login", "time": "2026-12-19T21:30:26.147476"}
+2026-12-20T00:30:26.243356	WARN	response/handler.go:79	failed to login user	{"request_id": "84e71ba6-cd76-4eda-a8ea-ab14b477ba9b", "url": "/api/v1/auth/login", "error": "unauthorized"}
+2026-12-20T00:30:26.243456	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "84e71ba6-cd76-4eda-a8ea-ab14b477ba9b", "url": "/api/v1/auth/login", "latency": "95.979958ms", "status_code": 401}
+2026-12-20T00:30:41.805168	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "f139dd01-e3c3-4a62-bd19-8410b819905e", "url": "/api/v1/auth/login", "time": "2026-12-19T21:30:41.805130"}
+2026-12-20T00:30:41.902483	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "f139dd01-e3c3-4a62-bd19-8410b819905e", "url": "/api/v1/auth/login", "latency": "97.351334ms", "status_code": 200}
+2026-12-20T00:34:34.625123	WARN	server/server.go:68	Shutdown HTTP server

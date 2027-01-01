@@ -1,0 +1,2 @@
+2026-12-20T00:20:52.526718	DEBUG	api/main.go:37	Initializing postgres connection pool
+2026-12-20T00:20:52.532564	ERROR	api/main.go:44	failed to init postgres connection pool	{"error": "ping pgxpool: failed to connect to `user=bashir database=first_db`:\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused"}

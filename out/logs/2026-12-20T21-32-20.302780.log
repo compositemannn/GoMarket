@@ -1,0 +1,20 @@
+2026-12-21T00:32:20.302976	DEBUG	api/main.go:37	Initializing postgres connection pool
+2026-12-21T00:32:20.332581	DEBUG	api/main.go:70	Starting GoMarket
+2026-12-21T00:32:20.332623	DEBUG	api/main.go:74	Initializing HTTP server
+2026-12-21T00:32:20.332898	WARN	server/server.go:54	Start HTTP server	{"addr": ":5050"}
+2026-12-21T00:32:52.118491	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "b4881a7d-7223-41b0-8432-c05a40a5628a", "url": "/api/v1/auth/login", "time": "2026-12-20T21:32:52.118488"}
+2026-12-21T00:32:52.248119	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "b4881a7d-7223-41b0-8432-c05a40a5628a", "url": "/api/v1/auth/login", "latency": "129.629375ms", "status_code": 200}
+2026-12-21T00:33:26.689791	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "1a45fbeb-1155-4ede-8e90-60feb1b85f37", "url": "/api/v1/users/me", "time": "2026-12-20T21:33:26.688662"}
+2026-12-21T00:33:26.690271	WARN	response/handler.go:79	invalid authorization header	{"request_id": "1a45fbeb-1155-4ede-8e90-60feb1b85f37", "url": "/api/v1/users/me", "error": "unauthorized"}
+2026-12-21T00:33:26.690811	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "1a45fbeb-1155-4ede-8e90-60feb1b85f37", "url": "/api/v1/users/me", "latency": "2.147125ms", "status_code": 401}
+2026-12-21T00:33:46.911519	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "cadb90ef-d660-498f-970b-2a4ec4be002e", "url": "/api/v1/users/me", "time": "2026-12-20T21:33:46.911507"}
+2026-12-21T00:33:46.913259	WARN	response/handler.go:79	failed to decode and validate HTTP request	{"request_id": "cadb90ef-d660-498f-970b-2a4ec4be002e", "url": "/api/v1/users/me", "error": "invalid argument: decode json: EOF"}
+2026-12-21T00:33:46.913478	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "cadb90ef-d660-498f-970b-2a4ec4be002e", "url": "/api/v1/users/me", "latency": "1.970459ms", "status_code": 400}
+2026-12-21T00:34:01.788118	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "01ab4416-0a25-4872-a70a-9b162f4d6a0d", "url": "/api/v1/users/me", "time": "2026-12-20T21:34:01.788096"}
+2026-12-21T00:34:01.941187	WARN	response/handler.go:79	failed to patch user	{"request_id": "01ab4416-0a25-4872-a70a-9b162f4d6a0d", "url": "/api/v1/users/me", "error": "conflict"}
+2026-12-21T00:34:01.941280	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "01ab4416-0a25-4872-a70a-9b162f4d6a0d", "url": "/api/v1/users/me", "latency": "153.185375ms", "status_code": 409}
+2026-12-21T00:34:27.557039	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "99bfde0d-09d7-468a-ac02-1f2795cb1626", "url": "/api/v1/users/me", "time": "2026-12-20T21:34:27.557024"}
+2026-12-21T00:34:27.661809	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "99bfde0d-09d7-468a-ac02-1f2795cb1626", "url": "/api/v1/users/me", "latency": "104.78575ms", "status_code": 200}
+2026-12-21T00:34:48.669665	DEBUG	middleware/common.go:74	>>> incoming HTTP request	{"request_id": "2735723c-3e73-4fcb-9e5f-0ccbe892a913", "url": "/api/v1/users/me", "time": "2026-12-20T21:34:48.669653"}
+2026-12-21T00:34:48.767791	DEBUG	middleware/common.go:81	<<< done HTTP request	{"request_id": "2735723c-3e73-4fcb-9e5f-0ccbe892a913", "url": "/api/v1/users/me", "latency": "98.13675ms", "status_code": 200}
+2026-12-21T00:36:04.721125	WARN	server/server.go:68	Shutdown HTTP server

@@ -1,0 +1,2 @@
+2026-11-18T22:02:45.444244	DEBUG	api/main.go:35	Initializing postgres connection pool
+2026-11-18T22:02:45.453508	ERROR	api/main.go:42	failed to init postgres connection pool	{"error": "ping pgxpool: failed to connect to `user=bashir database=first_db`: [::1]:5432 (localhost): server error: FATAL: database \"first_db\" does not exist (SQLSTATE 3D000)"}
