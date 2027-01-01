@@ -1,5 +1,0 @@
-2026-11-18T22:03:26.002710	DEBUG	api/main.go:35	Initializing postgres connection pool
-2026-11-18T22:03:26.014914	DEBUG	api/main.go:51	Starting GoMarket
-2026-11-18T22:03:26.014960	DEBUG	api/main.go:55	Initializing HTTP server
-2026-11-18T22:03:26.015871	WARN	server/server.go:54	Start HTTP server	{"addr": ":5050"}
-2026-11-18T22:04:49.401340	WARN	server/server.go:68	Shutdown HTTP server

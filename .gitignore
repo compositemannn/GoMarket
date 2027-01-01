@@ -1,2 +1,6 @@
 .env
-out.DS_Store
+.env.*
+!.env.example
+out/
+logs/
+.DS_Store
