@@ -1,5 +1,0 @@
-2026-11-18T22:17:30.878930	DEBUG	api/main.go:35	Initializing postgres connection pool
-2026-11-18T22:17:30.905846	DEBUG	api/main.go:51	Starting GoMarket
-2026-11-18T22:17:30.905869	DEBUG	api/main.go:55	Initializing HTTP server
-2026-11-18T22:17:30.905914	WARN	server/server.go:54	Start HTTP server	{"addr": ":5050"}
-2026-11-18T22:17:30.906024	ERROR	api/main.go:69	HTTP-server run error	{"error": "listen and serve HTTP: listen tcp :5050: bind: address already in use"}

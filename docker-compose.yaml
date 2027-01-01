@@ -1,4 +1,16 @@
 services:
+  api:
+    image: gomarket:local
+    ports:
+      - "5050:5050"
+    env_file: .env
+    environment:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      LOGGER_LEVEL: debug
+      LOGGER_FOLDER: /app/logs
+    depends_on:
+      - postgres
   postgres:
     image: postgres:18.1-bookworm
     container_name: gomarket-env-postgres
