@@ -48,7 +48,6 @@ func (h *UsersHTTPHandler) CreateUser(w http.ResponseWriter, r *http.Request) {
 	}
 
 	response := dtoFromDomain(userDomain)
-
 	responseHandler.JSONResponse(response, http.StatusCreated)
 
 }

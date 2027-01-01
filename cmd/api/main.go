@@ -6,7 +6,9 @@ import (
 	"os"
 	"os/signal"
 	"syscall"
+	"time"
 
+	core_auth_jwt "github.com/compositemannn/GoMarket/internal/core/auth"
 	core_logger "github.com/compositemannn/GoMarket/internal/core/logger"
 	core_postgres_pool "github.com/compositemannn/GoMarket/internal/core/repository/postgres/pool"
 	core_http_middleware "github.com/compositemannn/GoMarket/internal/core/transport/http/middleware"
@@ -46,11 +48,28 @@ func main() {
 
 	usersRepository := users_postgres_repository.NewUsersRepository(pool)
 
-	usersService := users_service.NewUsersService(usersRepository)
+	secret := os.Getenv("JWT_SECRET")
+	ttlString := os.Getenv("JWT_ACCESS_TTL")
+	ttl, err := time.ParseDuration(ttlString)
+	if err != nil {
+		logger.Error("failed to parse duration from ttlString", zap.Error(err))
+		return
+	}
+	jwtIssuer, err := core_auth_jwt.NewIssuer(
+		secret,
+		ttl,
+	)
+	if err != nil {
+		logger.Error("failed to init jwtIssier", zap.Error(err))
+		return
+	}
+	authMiddleware := core_http_middleware.JWTMiddleware(jwtIssuer)
+
+	usersService := users_service.NewUsersService(usersRepository, jwtIssuer)
 
 	logger.Debug("Starting GoMarket")
 
-	usersTransportHTTP := users_transport_http.NewUsersHTTPHandler(usersService)
+	usersTransportHTTP := users_transport_http.NewUsersHTTPHandler(usersService, authMiddleware)
 
 	logger.Debug("Initializing HTTP server")
 	server := core_http_server.NewHTTPServer(

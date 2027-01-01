@@ -65,6 +65,11 @@ func (h *HTTPResponseHandler) ErrorResponse(err error, message string) {
 		publicMessage = "not found"
 		logFunc = h.log.Debug
 
+	case errors.Is(err, core_errors.ErrUnauthorized):
+		statusCode = http.StatusUnauthorized
+		publicMessage = "unauthorized"
+		logFunc = h.log.Warn
+
 	default:
 		statusCode = http.StatusInternalServerError
 		publicMessage = "internal server error"

@@ -4,6 +4,10 @@ import "net/http"
 
 type Middleware func(http.Handler) http.Handler
 
+type TokenValidator interface {
+	ValidateAccessToken(accessToken string) (int64, error)
+}
+
 func ChainMiddleware(
 	h http.Handler,
 	m ...Middleware,

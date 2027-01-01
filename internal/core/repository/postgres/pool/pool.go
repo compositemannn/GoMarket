@@ -16,6 +16,8 @@ type Pool interface {
 	Exec(ctx context.Context, sql string, arguments ...any) (pgconn.CommandTag, error) // результат не строки (UPDATE)
 	Close()
 
+	Begin(ctx context.Context) (pgx.Tx, error)
+
 	OpTimeout() time.Duration // возвращает продолжительность таймаута
 }
 
