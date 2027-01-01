@@ -1,0 +1,7 @@
+.git
+.github
+.env
+.env.*
+out/
+logs/
+.DS_Store
